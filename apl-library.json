@@ -1,20 +1,20 @@
 {
-  "name": "vector_quantize_pytorch",
-  "package": "vector-quantize-pytorch",
-  "version": "1.0.0",
-  "title": "مكتبة vector_quantize_pytorch — مكتبة vector_quantize_pytorch للغة APL للغة APL",
-  "description": "مكتبة vector_quantize_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة vector_quantize_pytorch.",
-  "entry": "vector_quantize_pytorch_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "vector-quantize-pytorch"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "vector_quantize_pytorch"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-vector_quantize_pytorch"
+ "name": "vector_quantize_pytorch",
+ "package": "vector-quantize-pytorch",
+ "version": "1.0.0",
+ "title": "مكتبة vector_quantize_pytorch للغة APL",
+ "description": "مكتبة vector_quantize_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة vector_quantize_pytorch.",
+ "entry": "vector_quantize_pytorch_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "vector-quantize-pytorch"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "vector_quantize_pytorch"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-vector_quantize_pytorch"
 }
