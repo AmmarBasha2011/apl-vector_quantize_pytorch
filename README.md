@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة vector_quantize_pytorch للغة APL
 
 مكتبة vector_quantize_pytorch للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `vector_quantize_pytorch`.
